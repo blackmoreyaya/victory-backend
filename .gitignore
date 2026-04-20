@@ -1,0 +1,31 @@
+# ========================
+# BACKEND (Python/FastAPI)
+# ========================
+# Entornos virtuales
+venv/
+env/
+.env
+
+# Archivos cacheados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Base de datos local (¡Muy importante no subir datos de prueba!)
+*.db
+*.sqlite3
+
+# ========================
+# FRONTEND (React/Vite)
+# ========================
+node_modules/
+dist/
+build/
+.env.local
+.env.development
+.env.production
+/.vscode
+
+# Archivos de sistema operativo
+.DS_Store
+Thumbs.db
